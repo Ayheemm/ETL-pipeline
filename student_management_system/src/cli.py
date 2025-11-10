@@ -19,7 +19,7 @@ class CLI:
         print("5. Exit")
 
     def add_student(self):
-        name = input("Enter student name: ")
+        name = input("Enter student name: ") #comment
         age = int(input("Enter student age: "))
         major = input("Enter student major: ")
         email = input("Enter student email: ")
